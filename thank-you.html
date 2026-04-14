@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>شكراً لك | Ivan Shop</title>
+  <meta name="description" content="شكراً على طلبك من Ivan Shop. توصلنا بطلبك بنجاح وسيتم التواصل معك قريباً لتأكيده." />
+  <meta name="robots" content="noindex,follow" />
+  <meta name="theme-color" content="#090512" />
+  <link rel="icon" href="assets/logo.png" type="image/png" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body { min-height: 100vh; display: grid; place-items: center; }
+    .thanks-shell { width: min(calc(100% - 32px), 820px); text-align: center; padding: 34px; }
+    .thanks-shell img { width: 130px; margin: 0 auto 24px; }
+    .thanks-shell h1 { font-size: clamp(2.4rem, 5vw, 4rem); margin: 0 0 14px; }
+    .thanks-shell p { color: var(--muted); line-height: 1.9; max-width: 620px; margin: 0 auto 18px; }
+    .thanks-actions { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-top: 26px; }
+  </style>
+</head>
+<body>
+  <canvas class="rgb-bg" id="rgbBg" aria-hidden="true"></canvas>
+  <div class="noise"></div>
+  <main class="thanks-shell glow-card reveal visible">
+    <img src="assets/logo.png" alt="Ivan Shop" />
+    <span class="eyebrow">تم إرسال الطلب بنجاح</span>
+    <h1>شكراً على ثقتك في Ivan Shop</h1>
+    <p>
+      توصلنا بالطلب ديالك، وغادي يتم التواصل معاك في أقرب وقت لتأكيد المعلومات وإتمام العملية.
+      إلى بغيتي تزيد شي ملاحظة أو تستفسر دابا، تقدر تراسلنا مباشرة على واتساب.
+    </p>
+    <div class="thanks-actions">
+      <a href="index.html" class="btn btn-secondary">الرجوع للصفحة الرئيسية</a>
+      <a href="https://wa.me/212682877811" target="_blank" rel="noopener" class="btn btn-primary">التواصل عبر واتساب</a>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

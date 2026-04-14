@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ivan Shop | Firework RGB Lights - إضاءة ذكية كتبدل الجو كامل</title>
+  <meta name="description" content="Firework RGB Lights من Ivan Shop: 16 مليون لون، تحكم بالتطبيق والريموت، مزامنة مع الموسيقى، أنماط ضوئية متعددة، وتوصيل مجاني داخل العرض الحالي. اطلبها الآن بسهولة." />
+  <meta name="keywords" content="Ivan Shop, Firework RGB Lights, RGB lights Morocco, إضاءة RGB, إضاءة ذكية, LED firework, app control lights, music sync lights, LED decor maroc" />
+  <meta name="author" content="Ivan Shop" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <meta name="theme-color" content="#090512" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_MA" />
+  <meta property="og:site_name" content="Ivan Shop" />
+  <meta property="og:title" content="Ivan Shop | Firework RGB Lights" />
+  <meta property="og:description" content="إضاءة ذكية بستايل Firework: ألوان مبهرة، تحكم ذكي، ومشهد بصري يخلي أي زاوية تولي استثنائية." />
+  <meta property="og:image" content="assets/product-1.jpeg" />
+  <meta property="og:image:alt" content="Firework RGB Lights من Ivan Shop" />
+  <meta property="og:url" content="/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="/" />
+  <link rel="icon" href="assets/logo.png" type="image/png" />
+  <link rel="preload" href="assets/logo.png" as="image" />
+  <link rel="preload" href="assets/product-1.jpeg" as="image" />
+  <link rel="preload" href="assets/demo.mp4" as="video" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Firework RGB Lights",
+    "brand": {"@type": "Brand", "name": "Ivan Shop"},
+    "description": "إضاءة Firework RGB ذكية مع تحكم بالتطبيق والريموت، أوضاع متعددة، تفاعل مع الموسيقى، وتشغيل عبر USB.",
+    "image": [
+      "assets/product-1.jpeg",
+      "assets/product-2.jpeg",
+      "assets/product-3.jpeg"
+    ],
+    "offers": [
+      {
+        "@type": "Offer",
+        "priceCurrency": "MAD",
+        "price": "199",
+        "availability": "https://schema.org/InStock",
+        "description": "قطعة واحدة"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "MAD",
+        "price": "299",
+        "availability": "https://schema.org/InStock",
+        "description": "قطعتان"
+      },
+      {
+        "@type": "Offer",
+        "priceCurrency": "MAD",
+        "price": "379",
+        "availability": "https://schema.org/InStock",
+        "description": "3 قطع"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "187"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "كيفاش كيتحكم فالمنتج؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "يمكن التحكم فيه بالتطبيق، بالريموت، وبأزرار التحكم حسب النسخة المتوفرة."}
+      },
+      {
+        "@type": "Question",
+        "name": "واش كيتفاعل مع الموسيقى؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "نعم، المنتج يدعم أنماط متفاعلة مع الصوت والموسيقى لخلق أجواء ديناميكية أكثر."}
+      },
+      {
+        "@type": "Question",
+        "name": "واش التركيب ساهل؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "نعم، التركيب بسيط وسريع، ويتشغل عبر USB ما كيحتاجش تعقيد."}
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="site-loader" id="siteLoader" aria-hidden="true">
+    <div class="loader-content">
+      <div class="loader-firework">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <img src="assets/logo.png" alt="Ivan Shop" class="loader-logo" />
+      <p>Ivan Shop كتوّجد ليك تجربة ضوئية خيالية...</p>
+    </div>
+  </div>
+
+  <canvas class="rgb-bg" id="rgbBg" aria-hidden="true"></canvas>
+  <div class="noise"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <p>🚚 توصيل مجاني داخل العرض الحالي</p>
+      <a href="https://wa.me/212682877811" target="_blank" rel="noopener">واتساب: 06 82 87 78 11</a>
+    </div>
+  </div>
+
+  <header class="header" id="top">
+    <div class="container nav-shell">
+      <a class="brand" href="#top" aria-label="Ivan Shop Home">
+        <img src="assets/logo.png" alt="Ivan Shop logo" />
+        <span>
+          <strong>Ivan Shop</strong>
+          <small>Connect. Discover. Deliver.</small>
+        </span>
+      </a>
+
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="فتح القائمة">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="mainNav">
+        <a href="#features">المميزات</a>
+        <a href="#showcase">العرض</a>
+        <a href="#gallery">الصور</a>
+        <a href="#pricing">الأثمنة</a>
+        <a href="#reviews">الآراء</a>
+        <a href="#faq">الأسئلة</a>
+        <a href="#order" class="nav-cta">اطلب الآن</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">ديكور كيشد العين من أول ثانية</span>
+          <h1>
+            Firework RGB Lights<br />
+            <span class="typing" data-words='["كتبدل الجو كامل","كتعطي لمسة فاخرة","كتخلي أي زاوية تنبض"]'></span>
+          </h1>
+          <p class="hero-text">
+            من غرفة النوم حتى ركن الألعاب والتصوير، هاد الإضاءة كتخلق مشهد بصري مذهل بألوان متحركة وتفاعل ذكي مع الموسيقى، باش الزاوية ديالك تولي استثنائية فعلاً.
+          </p>
+
+          <div class="hero-points">
+            <span>16 مليون لون</span>
+            <span>App + Remote</span>
+            <span>Music Sync</span>
+            <span>USB سهل التشغيل</span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#order" class="btn btn-primary magnetic">اطلب العرض الآن</a>
+            <a href="#video" class="btn btn-secondary">شوف الفيديو</a>
+          </div>
+
+          <div class="hero-mini-grid">
+            <article class="mini-card glow-card">
+              <strong>3 طرق للتحكم</strong>
+              <span>التطبيق، الريموت، وأزرار التحكم</span>
+            </article>
+            <article class="mini-card glow-card">
+              <strong>أنماط ديناميكية</strong>
+              <span>ألوان ثابتة ومتحركة حسب الجو اللي بغيتي</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal delay-1">
+          <div class="product-stage glow-card">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <img src="assets/product-1.jpeg" alt="إضاءة Firework RGB على الحائط" class="hero-main-image" />
+            <div class="floating-card floating-a">
+              <strong>واو إفكت</strong>
+              <span>كيبان من أول نظرة</span>
+            </div>
+            <div class="floating-card floating-b">
+              <strong>Free Delivery</strong>
+              <span>توصيل مجاني</span>
+            </div>
+            <div class="floating-card floating-c">
+              <strong>Smart Mood</strong>
+              <span>جو مختلف كل مرة</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container stats-strip reveal">
+        <div><strong>16M</strong><span>لون قابل للتخصيص</span></div>
+        <div><strong>App</strong><span>تحكم سهل وسريع</span></div>
+        <div><strong>Sync</strong><span>تفاعل مع الموسيقى</span></div>
+        <div><strong>USB</strong><span>تشغيل عملي</span></div>
+      </div>
+    </section>
+
+    <section class="section story-section">
+      <div class="container story-grid">
+        <div class="story-media reveal">
+          <div class="story-image-stack">
+            <img src="assets/product-2.jpeg" alt="ألوان متعددة Firework RGB" class="tilt-card" />
+            <img src="assets/product-3.jpeg" alt="Firework RGB مع التطبيق والريموت" class="tilt-card secondary" />
+          </div>
+        </div>
+        <div class="story-copy reveal delay-1">
+          <span class="section-kicker">علاش كيتباع بسرعة؟</span>
+          <h2>حيت ماشي غير ضوء... راه تجربة كاملة</h2>
+          <p>
+            الزائر ما كيشوفش مجرد ليدات، كيشوف قطعة ديكور كتزيد الحياة لأي بلاصة: جلسة هادئة، setup ديال gaming، هدية مميزة، أو خلفية رهيبة للتصوير والريلز.
+          </p>
+          <ul class="story-list">
+            <li>كيعطي إحساس premium بلمسة واحدة</li>
+            <li>سهل فالتركيب وما كيحتاجش تعقيد</li>
+            <li>مثالي للغرف، السهرات، المناسبات والزوايا الإبداعية</li>
+            <li>كيخلي الشخص يحس بفرق واضح مباشرة من أول تشغيل</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">المميزات الأساسية</span>
+          <h2>كل خاصية مصممة باش تخليك تستمتع وتقرر بسرعة</h2>
+          <p>التركيز هنا على الحاجة اللي كاتهم الزبون: الشكل، السهولة، والتحكم الكامل فالأجواء.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card glow-card reveal">
+            <div class="feature-icon">✦</div>
+            <h3>ألوان RGB ساحرة</h3>
+            <p>تدرجات لونية نابضة كتخلق شكل Firework مميز على الحائط أو أي مساحة داخلية.</p>
+          </article>
+          <article class="feature-card glow-card reveal delay-1">
+            <div class="feature-icon">⌘</div>
+            <h3>تحكم بالتطبيق والريموت</h3>
+            <p>بدل الألوان والأنماط والسطوع بسهولة من الهاتف أو الريموت حسب الراحة ديالك.</p>
+          </article>
+          <article class="feature-card glow-card reveal delay-2">
+            <div class="feature-icon">♫</div>
+            <h3>تفاعل مع الموسيقى</h3>
+            <p>الإضاءة كتزيد تتحرك مع الإيقاع باش تخلق vibe استثنائي فالسهرات أو gaming setup.</p>
+          </article>
+          <article class="feature-card glow-card reveal">
+            <div class="feature-icon">⚡</div>
+            <h3>تشغيل عبر USB</h3>
+            <p>حل عملي وسريع، ساهل فالتشغيل ومناسب للاستعمال اليومي داخل الغرفة أو المكتب.</p>
+          </article>
+          <article class="feature-card glow-card reveal delay-1">
+            <div class="feature-icon">◎</div>
+            <h3>أنماط كثيرة</h3>
+            <p>بدل بين مودات هادئة، احتفالية، رومانسية أو حيوية حسب اللحظة والجو اللي بغيتي.</p>
+          </article>
+          <article class="feature-card glow-card reveal delay-2">
+            <div class="feature-icon">★</div>
+            <h3>مثالية للهدايا والديكور</h3>
+            <p>منتج كيشد الانتباه ومناسب لأي شخص باغي يرفع مستوى الديكور بطريقة عصرية.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section video-section" id="showcase">
+      <div class="container video-wrap reveal">
+        <div class="section-head left">
+          <span class="section-kicker">العرض الحقيقي</span>
+          <h2 id="video">شوف المنتج كيفاش كيبان فالفيديو</h2>
+          <p>الفيديو حاضر باش الزبون يشوف التأثير الحقيقي للإضاءة ويتحمس أكثر للطلب.</p>
+        </div>
+        <div class="video-shell glow-card">
+          <video controls playsinline preload="metadata" poster="assets/video-poster.jpg">
+            <source src="assets/demo.mp4" type="video/mp4" />
+            المتصفح ديالك ما كيدعمش تشغيل الفيديو.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">معرض الصور</span>
+          <h2>سلايدر احترافي يعرض أقوى لقطات المنتج</h2>
+        </div>
+
+        <div class="slider reveal">
+          <button class="slider-btn prev" id="prevSlide" aria-label="السابق">‹</button>
+          <div class="slides" id="slides">
+            <article class="slide active">
+              <img src="assets/product-1.jpeg" alt="عرض المنتج مع الأسعار" />
+            </article>
+            <article class="slide">
+              <img src="assets/product-2.jpeg" alt="Firework RGB متعدد الألوان" />
+            </article>
+            <article class="slide">
+              <img src="assets/product-3.jpeg" alt="Firework RGB مع التطبيق والريموت" />
+            </article>
+          </div>
+          <button class="slider-btn next" id="nextSlide" aria-label="التالي">›</button>
+          <div class="slider-dots" id="sliderDots"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section comparison-section">
+      <div class="container comparison-grid">
+        <div class="comparison-copy reveal">
+          <span class="section-kicker">شنو غادي تربح؟</span>
+          <h2>بلاصة عادية تولي ركنة فيها حياة</h2>
+          <p>
+            الفرق كيبان مباشرة: قبل كان الضوء عادي، دابا عندك ديكور كيلفت الانتباه، كيزيد القيمة البصرية، وكيخلي الجو كامل فيه شخصية.
+          </p>
+        </div>
+        <div class="comparison-cards reveal delay-1">
+          <article class="compare-card">
+            <small>قبل</small>
+            <strong>زاوية ساكتة</strong>
+            <p>إضاءة تقليدية وما فيهاش تأثير بصري.</p>
+          </article>
+          <article class="compare-card active">
+            <small>من بعد</small>
+            <strong>زاوية كتشد العين</strong>
+            <p>ألوان، حركة، وديكور كيبان premium فثواني.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pricing" id="pricing">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">العرض والأسعار</span>
+          <h2>اختار الباك اللي مناسب ليك</h2>
+          <p>كل الباكات تشمل التوصيل المجاني داخل العرض الحالي.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card glow-card reveal">
+            <span class="price-tag">Starter</span>
+            <h3>1 قطعة</h3>
+            <div class="price">199<span>درهم</span></div>
+            <ul>
+              <li>مثالية لتجربة أولى</li>
+              <li>زاوية واحدة بشكل رائع</li>
+              <li>توصيل مجاني</li>
+            </ul>
+            <a href="#order" class="btn btn-secondary">نختار هادي</a>
+          </article>
+          <article class="price-card glow-card featured reveal delay-1">
+            <span class="best-seller">الأكثر طلباً</span>
+            <span class="price-tag">Duo Pack</span>
+            <h3>2 قطع</h3>
+            <div class="price">299<span>درهم</span></div>
+            <ul>
+              <li>أفضل قيمة مقابل الثمن</li>
+              <li>تنسيق أقوى داخل الغرفة</li>
+              <li>مثالي للهدية أو زوج زوايا</li>
+            </ul>
+            <a href="#order" class="btn btn-primary">بغيتها دابا</a>
+          </article>
+          <article class="price-card glow-card reveal delay-2">
+            <span class="price-tag">Trio Pack</span>
+            <h3>3 قطع</h3>
+            <div class="price">379<span>درهم</span></div>
+            <ul>
+              <li>أقوى حضور بصري</li>
+              <li>مناسب للمناسبات والديكور الكامل</li>
+              <li>توصيل مجاني</li>
+            </ul>
+            <a href="#order" class="btn btn-secondary">اختيار ذكي</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">آراء الزبناء</span>
+          <h2>كلمات كتزيد الثقة قبل الطلب</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card glow-card reveal">
+            <div class="stars">★★★★★</div>
+            <p>"بصراحة فوق التوقعات. ركبتها فالغرفة وفعلاً تبدل الجو كامل. حتى فالصور كيبان شكلها تحفة."</p>
+            <strong>سارة - الدار البيضاء</strong>
+          </article>
+          <article class="review-card glow-card reveal delay-1">
+            <div class="stars">★★★★★</div>
+            <p>"التحكم ساهل بزاف، والفيديو ما كيظلمهاش. فالحقيقة كتبان زوينة أكثر. خديت جوج وطلعوا واعرين."</p>
+            <strong>حمزة - مراكش</strong>
+          </article>
+          <article class="review-card glow-card reveal delay-2">
+            <div class="stars">★★★★★</div>
+            <p>"خديتها هدية وتعجبو بها بزاف. packaging زوين والتوصيل جا مزيان."</p>
+            <strong>إيمان - طنجة</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="container faq-grid">
+        <div class="faq-copy reveal">
+          <span class="section-kicker">الأسئلة الشائعة</span>
+          <h2>جاوبنا على أهم الأسئلة قبل ما تطلب</h2>
+          <p>باش القرار يكون سهل وواضح، خليّنا نجاوبو على أكثر التساؤلات اللي كتوصلنا.</p>
+        </div>
+        <div class="faq-list reveal delay-1">
+          <details class="faq-item" open>
+            <summary>واش كيتحكم فيه بالتطبيق والريموت؟</summary>
+            <p>نعم، المنتج كيدعم التحكم بالتطبيق والريموت، وكاين كذلك تحكم مباشر حسب النسخة.</p>
+          </details>
+          <details class="faq-item">
+            <summary>واش مناسب لغرفة النوم والـ gaming setup؟</summary>
+            <p>أكيد، هاد المنتج متصمم باش يعطي لمسة بصرية قوية فغرفة النوم، المكتب، ركن الألعاب أو حتى الزوايا ديال التصوير.</p>
+          </details>
+          <details class="faq-item">
+            <summary>واش كيتفاعل مع الموسيقى؟</summary>
+            <p>نعم، فيه مودات متفاعلة مع الصوت والموسيقى باش يزيد الحماس ويخلق أجواء ديناميكية.</p>
+          </details>
+          <details class="faq-item">
+            <summary>كيفاش كيتشغل؟</summary>
+            <p>كيتشغل عبر USB، وهادشي كيخلي الاستعمال سهل وعملي فعدة أماكن داخل المنزل.</p>
+          </details>
+          <details class="faq-item">
+            <summary>واش كاين التوصيل؟</summary>
+            <p>نعم، العرض الحالي فيه توصيل مجاني. عمر الفورم وغادي يتم التواصل معاك لتأكيد الطلب.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section order" id="order">
+      <div class="container order-grid">
+        <div class="order-copy reveal">
+          <span class="section-kicker">أكمل الطلب</span>
+          <h2>خلي Ivan Shop تتواصل معاك بسرعة</h2>
+          <p>
+            عمر المعلومات ديالك واختار الباك المناسب، وغادي يتم التواصل معاك لتأكيد الطلب. إلا بغيتي استفسار سريع، تواصل معنا مباشرة على واتساب.
+          </p>
+          <div class="contact-cards">
+            <a class="contact-card glow-card" href="https://wa.me/212682877811" target="_blank" rel="noopener">
+              <strong>واتساب مباشر</strong>
+              <span>+212 682-877811</span>
+            </a>
+            <a class="contact-card glow-card" href="tel:+212682877811">
+              <strong>اتصال هاتفي</strong>
+              <span>06 82 87 78 11</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="order-form-shell glow-card reveal delay-1">
+          <form action="https://formspree.io/f/mojyvrno" method="POST" class="order-form" id="orderForm">
+            <input type="hidden" name="_subject" value="طلب جديد من موقع Ivan Shop" />
+            <input type="hidden" name="_next" value="thank-you.html" />
+            <div class="field-row">
+              <label>
+                <span>الاسم الكامل</span>
+                <input type="text" name="name" placeholder="الاسم الكامل" required />
+              </label>
+              <label>
+                <span>رقم الهاتف</span>
+                <input type="tel" name="phone" placeholder="06XXXXXXXX" required />
+              </label>
+            </div>
+            <div class="field-row">
+              <label>
+                <span>المدينة</span>
+                <input type="text" name="city" placeholder="المدينة" required />
+              </label>
+              <label>
+                <span>الكمية</span>
+                <select name="quantity" required>
+                  <option value="">اختار الباك</option>
+                  <option value="1 قطعة - 199 درهم">1 قطعة - 199 درهم</option>
+                  <option value="2 قطع - 299 درهم">2 قطع - 299 درهم</option>
+                  <option value="3 قطع - 379 درهم">3 قطع - 379 درهم</option>
+                </select>
+              </label>
+            </div>
+            <label>
+              <span>العنوان</span>
+              <input type="text" name="address" placeholder="العنوان الكامل" required />
+            </label>
+            <label>
+              <span>ملاحظة إضافية (اختياري)</span>
+              <textarea name="message" rows="4" placeholder="مثلاً: أفضل الاتصال بعد 6 مساءً"></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary btn-full magnetic">تأكيد الطلب الآن</button>
+            <p class="form-note">بمجرد إرسال الطلب، غادي توصلك المتابعة من فريق Ivan Shop في أقرب وقت.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#top">
+          <img src="assets/logo.png" alt="Ivan Shop logo" />
+          <span>
+            <strong>Ivan Shop</strong>
+            <small>Connect. Discover. Deliver.</small>
+          </span>
+        </a>
+        <p>متجر كيركز على منتجات ذكية وديكور كيخلي التجربة اليومية أجمل وأمتع.</p>
+      </div>
+      <div>
+        <h3>روابط مهمة</h3>
+        <div class="footer-links">
+          <a href="#features">المميزات</a>
+          <a href="#pricing">الأسعار</a>
+          <a href="#faq">الأسئلة الشائعة</a>
+          <a href="#order">الطلب</a>
+        </div>
+      </div>
+      <div>
+        <h3>تواصل معنا</h3>
+        <div class="footer-links">
+          <a href="https://wa.me/212682877811" target="_blank" rel="noopener">واتساب</a>
+          <a href="tel:+212682877811">الهاتف</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a class="sticky-whatsapp magnetic" href="https://wa.me/212682877811?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B7%D9%84%D8%A8%20Firework%20RGB%20Lights" target="_blank" rel="noopener" aria-label="واتساب">
+    <span>واتساب</span>
+  </a>
+
+  <div class="sticky-cta">
+    <a href="#order" class="btn btn-primary">اطلب الآن</a>
+    <a href="https://wa.me/212682877811" target="_blank" rel="noopener" class="btn btn-secondary">تواصل واتساب</a>
+  </div>
+
+  <div class="offer-popup" id="offerPopup" aria-hidden="true">
+    <div class="offer-box-popup glow-card">
+      <button class="close-popup" id="closePopup" aria-label="إغلاق">×</button>
+      <span class="offer-badge">عرض خاص</span>
+      <h3>قبل ما تمشي...</h3>
+      <p>اختار الباك اللي مناسب ليك وخذ التوصيل المجاني داخل العرض الحالي.</p>
+      <a href="#order" class="btn btn-primary" id="popupCta">نستافد من العرض</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
